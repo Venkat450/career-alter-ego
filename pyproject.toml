@@ -1,0 +1,17 @@
+[project]
+name = "alter-ego"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "gradio>=6.7.0",
+    "ipykernel>=7.2.0",
+    "numpy>=2.4.2",
+    "openai>=2.24.0",
+    "openai-agents>=0.10.2",
+    "pypdf>=6.7.3",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+]

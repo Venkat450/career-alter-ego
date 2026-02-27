@@ -1,0 +1,148 @@
+Sree Venkat Chintakula STAR Stories – Experience Narrative
+
+  ------------------------------------------------------------
+  1. Heartland Community Network (HCN) – Enterprise Healthcare
+  Data Platform
+  ⭐ Situation
+
+When I joined HCN, 10+ statewide healthcare datasets were fragmented across systems. Reporting was slow, inconsistent, and audit preparation required heavy manual validation. Leadership needed reliable, HIPAA-compliant analytics across 20–40+ health centers.
+
+🎯 Task
+
+Design a scalable enterprise data architecture that:
+
+Consolidates heterogeneous datasets
+
+Reduces refresh cycles
+
+Improves audit readiness
+
+Enables executive-grade dashboards
+
+⚙️ Action
+
+I:
+
+Architected a multi-layer BigQuery warehouse (staging → curated → gold marts).
+
+Designed normalized and star schema models for workforce and clinical metrics.
+
+Built Python ETL + validation pipelines to automate ingestion and reconciliation.
+
+Implemented partitioning & clustering to reduce cost and latency.
+
+Defined KPI governance standards with executives.
+
+Built Power BI & Tableau dashboards for FTE ratios, patient volumes, training coverage.
+
+✅ Result
+
+Reduced refresh cycles by 70%
+
+Cut query latency and compute cost by ~35%
+
+Reduced audit prep time by 60%
+
+Standardized KPIs across 20+ health centers
+
+Improved reporting accuracy by ~35%
+
+💡 What This Shows
+
+You don’t just build dashboards. You build systems.
+You think architecture → governance → performance → business impact.
+  ------------------------------------------------------------
+  2. Indiana University School of Medicine – Alzheimer’s
+  Research Pipeline
+
+  Situation: Alzheimer’s progression research required
+  integrating genomic (>1M SNPs), imaging, and clinical
+  datasets under strict HIPAA compliance.
+
+  Task: Develop reproducible multimodal ML pipelines to
+  improve biomarker interpretability and statistical
+  robustness.
+
+  Action: Built multimodal ML pipelines combining genomics,
+  imaging, and clinical data. Performed GWAS using PLINK and
+  PCA for dimensionality reduction. Conducted hypothesis
+  testing and association analysis. Generated Manhattan and QQ
+  plots. Implemented secure de-identification workflows.
+
+  Result: Improved reproducibility and statistical power.
+  Enhanced biomarker interpretability. Reduced research output
+  preparation time by over 50%. Contributed to
+  publication-ready research outputs.
+  ------------------------------------------------------------
+
+3.  Cognizant Technology Solutions – Enterprise Data Engineering
+
+Situation: Enterprise reporting pipelines had long batch loads (90
+minutes), dashboard latency issues, and recurring data mismatches.
+
+Task: Improve system performance and reliability without disrupting
+production workflows.
+
+Action: Re-engineered ELT workflows using Oracle Data Integrator.
+Introduced materialized views and incremental loads. Optimized PL/SQL
+procedures. Redesigned OBIEE Physical, Logical, and Presentation layers.
+Implemented reconciliation and QA validation checks.
+
+Result: Reduced batch execution time from 90 to 55 minutes. Increased
+refresh frequency to hourly. Reduced QA turnaround time by 75%. Improved
+dashboard performance by 20–25%.
+
+  ------------------------------------------------------------
+  4. Movidu (IIT Bombay Collaboration) – Real-Time Compliance
+  Detection
+  ------------------------------------------------------------
+  5. Hotel Reservation No-Show Prediction Pipeline
+
+  Situation: Hotel operations experienced revenue loss due to
+  unpredictable reservation no-shows.
+
+  Task: Develop a production-grade ML forecasting pipeline.
+
+  Action: Engineered SQL and Python features. Trained LightGBM
+  models. Tracked experiments with MLflow. Automated
+  retraining and deployment via CI/CD on GCP.
+
+  Result: Enabled forecasting-based inventory allocation.
+  Established reproducible experiment tracking and deployment
+  workflow.
+  ------------------------------------------------------------
+
+6.  Network Security Phishing Detection Microservice
+
+Situation: Organizations required scalable real-time phishing URL
+detection.
+
+Task: Develop a containerized ML microservice with monitoring and CI/CD.
+
+Action: Engineered lexical and host-based features. Trained Random
+Forest classifier (96% accuracy). Built Flask API. Containerized with
+Docker. Deployed on AWS ECS with CI/CD and MLflow tracking.
+
+Result: Achieved 96% classification accuracy. Enabled scalable,
+monitored, production-ready deployment.
+
+  ------------------------------------------------------------
+  7. RAG & AI Engineering – Intelligent Document Systems
+
+  Situation: Organizations struggled with unstructured
+  knowledge across multiple document repositories.
+
+  Task: Develop retrieval-augmented generation (RAG) systems
+  for semantic search and reasoning.
+
+  Action: Built RAG pipelines using LangChain and Pinecone.
+  Evaluated retrieval precision and latency. Developed
+  multi-step agent workflows using LangGraph. Implemented
+  observability with LangSmith.
+
+  Result: Improved retrieval precision and response
+  consistency. Enabled multi-step reasoning workflows.
+  Deployed reusable APIs for downstream applications.
+  ------------------------------------------------------------
+
+End of Document
